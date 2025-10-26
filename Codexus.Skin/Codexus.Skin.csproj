@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Reference Include="Codexus.Base108X.Plugin">
+        <HintPath>..\Sdk\1.8.9.dll</HintPath>
+      </Reference>
+      <Reference Include="Codexus.Base1122.Plugin">
+        <HintPath>..\Sdk\1.12.2.dll</HintPath>
+      </Reference>
+      <Reference Include="Codexus.Base1200.Plugin">
+        <HintPath>..\Sdk\1.20.1.dll</HintPath>
+      </Reference>
+      <Reference Include="Codexus.Cipher">
+        <HintPath>..\Sdk\Codexus.Cipher.dll</HintPath>
+      </Reference>
+      <Reference Include="Codexus.Development.SDK">
+        <HintPath>..\Sdk\Codexus.Development.SDK.dll</HintPath>
+      </Reference>
+      <Reference Include="DotNetty.Buffers">
+        <HintPath>..\Sdk\DotNetty.Buffers.dll</HintPath>
+      </Reference>
+      <Reference Include="DotNetty.Common">
+        <HintPath>..\Sdk\DotNetty.Common.dll</HintPath>
+      </Reference>
+      <Reference Include="DotNetty.Transport">
+        <HintPath>..\Sdk\DotNetty.Transport.dll</HintPath>
+      </Reference>
+      <Reference Include="Serilog">
+        <HintPath>..\Sdk\Serilog.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+
+</Project>
